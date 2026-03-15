@@ -1,0 +1,20 @@
+{
+  "old": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "integer" },
+      "name": { "type": "string" },
+      "score": { "type": "integer" }
+    },
+    "required": ["id", "name", "score"]
+  },
+  "new": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "integer" },
+      "name": { "type": "string" },
+      "score": { "type": "number" }
+    },
+    "required": ["id", "name", "score"]
+  }
+}

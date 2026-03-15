@@ -1,0 +1,22 @@
+{
+  "old": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "integer" },
+      "name": { "type": "string" },
+      "email": { "type": "string", "format": "email" },
+      "status": { "type": "string", "enum": ["active", "inactive", "pending"] }
+    },
+    "required": ["id", "name", "email"]
+  },
+  "new": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "integer" },
+      "name": { "type": "string" },
+      "email": { "type": "string", "format": "email" },
+      "status": { "type": "string", "enum": ["active", "inactive", "pending"] }
+    },
+    "required": ["id", "name", "email"]
+  }
+}

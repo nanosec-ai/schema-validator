@@ -1,0 +1,18 @@
+{
+  "old": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "integer" },
+      "status": { "type": "string", "enum": ["active", "inactive", "pending", "archived"] }
+    },
+    "required": ["id", "status"]
+  },
+  "new": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "integer" },
+      "status": { "type": "string", "enum": ["active", "inactive", "pending"] }
+    },
+    "required": ["id", "status"]
+  }
+}
